@@ -355,6 +355,57 @@ The biological model should also be **generative**.
 New projects, skills, employers and experiences should fit naturally into the model rather than requiring new metaphors.
 
 ---
+# Insights as it Develops:
+
+Research Genome is not a collection of pages. It is a single, interactive exploration environment where multiple coordinated views present different aspects of the same underlying professional genome. 
+
+Research Genome is an interactive exploration environment rather than a collection of pages. Multiple coordinated views should present different perspectives of the same underlying data.
+
+## Navigation Philosophy
+
+Research Genome follows the principle of progressive disclosure.
+
+The interface should present only the information required for the current level of exploration.
+
+Users should move naturally through three stages:
+
+Overview
+
+↓
+
+Inspect
+
+↓
+
+Deep Dive
+
+Rather than overwhelming users with every available detail, additional information should appear only when curiosity demands it.
+
+
+## Note: 
+
+Pathways will be implemented in v2
+
+### Design Constraints:
+
+Every screen should answer one primary question.
+
+Overview
+
+"What capabilities exist?"
+
+Hover
+
+"Where is this capability used?"
+
+Inspector
+
+"What is this project?"
+
+Deep Dive
+
+"How was this built?"
+
 
 # Current Focus
 
@@ -362,11 +413,11 @@ New projects, skills, employers and experiences should fit naturally into the mo
 
 Current Phase:
 
-✅ Phase 1 — Research & Information Architecture
+✅ Phase 2 — UX Design / Interactive Prototype
 
 Current Objective:
 
-Define the biological model.
+Build the first interactive prototype and validate the interaction model.
 
 Ignore everything else until this is complete.
 

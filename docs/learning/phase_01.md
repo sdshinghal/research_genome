@@ -35,3 +35,10 @@ Allow objects to be classified in different ways, so that they can navigate and 
 
 7. Focused Navigation
 Navigation options should be meaningful, explaining what something is not where it is. 
+
+
+I iterated a few times over the architecture of the project in general, and think I finally have somehting I'm quite excited about. 
+
+Genes represent skills (or building blocks), these together make up projects represented by cells, such that the skills used for a project are the genes expressed in the cell. Following this cells will make up tissues that are the contexts/ life stages within which a project was completed. Chromosomes will be be a way of organising genes at a high level to represent different skill types, such as wet lab, dry lab etc. 
+
+The whole thing will follow the look of a genome browser to keep the analogy of the project going. It is being built with the help of LLMs, in that they are guiding me in how to proceed, but I will write thw code myself, using this as a learning experience for becoming a better software developer. 

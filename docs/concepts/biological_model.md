@@ -33,40 +33,27 @@ Expressed through
 Contributes to
 - Phenotype
 
-### Open Questions
-
---
-
 ## Chromosomes
 
 Chromosomes organise the genome into distinct structures that contain groups of genes.
 
 ## Represents in Research Genome
-Chromosomes are high-level domains of expertise.
 
-They provide organisation without changing the meaning of individual genes.
+Chromosomes are broad, mutually exclusive domains representing **where a skill was organisationally learned or housed** — not what it's used for.
 
-Examples include:
-
-- Programming
-- Bioinformatics
-- Artificial Intelligence
-- Frontend Development
-- Backend Development
-- Research
+Examples:
+- Wet Lab & Genetics
+- Computational Biology
+- Software Engineering
 - Science Communication
 
-A gene belongs to one chromosome, while a chromosome contains many genes.
-
-One thing to keep track of here is what are the high level organisational choices going to be, for instance programming would involve many skills that also come under bioinformatics, AI, etc. And so better defining the chromosomes may make more sense, perhaps as 3/4 more generic domains, that can be further subdivided as loci
+A gene belongs to exactly one chromosome (its origin domain). A chromosome contains many genes.
 
 > **Design Note**
 >
-> Chromosomes should represent broad, mutually exclusive domains wherever possible.
+> Chromosomes should represent broad, mutually exclusive domains wherever possible. They are organisational structures rather than tags — answering "where did I learn this," not "what do I use this for."
 
-They are organisational structures rather than tags.
-
-The exact chromosome structure remains intentionally undecided until more projects have been modelled.
+Keep the chromosome list small (4–6) and stable. Resist the urge to add a chromosome per tool or technology — that's what Pathways are for.
 
 # Genes
 
@@ -131,6 +118,8 @@ Expression is **not** a measure of competence.
 
 Instead, it represents the importance of that capability within a specific project.
 
+**Modelling note:** expression must be represented as a relationship between a gene and a cell (`gene_id, cell_id, expression_level`) — never as an attribute stored on the Gene or the Cell alone. The same gene will have different expression levels in different cells; storing it on either object independently breaks that.
+
 For example:
 ```
 | Gene | Expression |
@@ -143,9 +132,7 @@ For example:
 
 or 
 
-Scientific Writing
-
-(not expressed)
+Scientific Writing (not expressed)
 
 
 # Phenotype
@@ -189,7 +176,7 @@ Genome
 ```
 
 - The Genome contains Chromosomes.
-- Chromosomes organise Genes.
+- A Chromosome organises Genes by origin domain (one chromosome per gene).
 - Every Cell contains the Genome.
 - Different Cells express different Genes.
 - Gene expression determines which skills are used within a project.
@@ -209,6 +196,29 @@ Should they represent:
 - Something else?
 
 No decision has been made.
+
+---
+
+## Pathways
+
+### Biological Meaning
+
+A pathway is a functional network of genes that work together toward a shared outcome (e.g. glycolysis), often drawing on genes located across many different chromosomes.
+
+### Represents in Research Genome
+
+Pathways represent **cross-cutting functional groupings** — what a skill is *used for*, independent of where it was learned.
+
+Examples:
+- Data Pipelines (Python, Docker, Snakemake, FastAPI)
+- Interactive Interfaces (React, FastAPI, WebSockets)
+- Scientific Storytelling (Scientific Writing, Data Visualisation, Content Strategy)
+
+A gene may belong to many pathways. This is what resolves the "Python belongs to bioinformatics, AI, and backend at once" problem without weakening chromosome exclusivity: chromosome = origin (one), pathway = function (many).
+
+### Open Questions
+
+- How many pathways is too many before this becomes an unstructured tag system again? Revisit after Version 1 has real data.
 
 ---
 
